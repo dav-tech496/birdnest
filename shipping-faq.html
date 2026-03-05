@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Royal Nest | Shipping &amp; FAQ</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#F9F6F0',
+              gold: '#C5A059',
+              forest: '#1B3022',
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['Lato', 'system-ui', 'sans-serif'],
+            },
+            boxShadow: {
+              luxe: '0 24px 60px rgba(0, 0, 0, 0.35)',
+            },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-cream text-forest font-sans antialiased">
+<!-- Sticky Navigation -->
+<header class="fixed top-0 inset-x-0 z-50 border-b border-forest/10 bg-cream/95 backdrop-blur-md">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<a class="flex items-center space-x-3" href="index.html">
+<div class="h-9 w-9 rounded-full bg-gradient-to-br from-gold via-cream to-forest flex items-center justify-center shadow-md">
+<span class="text-xs font-semibold tracking-[0.18em] text-cream">RN</span>
+</div>
+<div class="flex flex-col leading-tight">
+<span class="font-serif text-lg tracking-wide uppercase" data-en="Royal Nest" data-mm="Royal Nest">Royal Nest</span>
+<span class="text-[11px] tracking-[0.22em] uppercase text-forest/60" data-en="Edible Bird's Nest" data-mm="ငှက်ပျောဝါး အ둥်း">Edible Bird's Nest</span>
+</div>
+</a>
+<button aria-label="Toggle navigation" class="md:hidden inline-flex items-center justify-center rounded-full border border-forest/15 bg-cream/60 p-2 text-forest/80 hover:bg-cream" id="nav-toggle">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</button>
+<nav class="hidden md:flex md:items-center md:space-x-8 text-sm tracking-[0.22em] uppercase" id="nav-menu">
+<a class="text-forest/70 hover:text-forest" data-en="Shop" data-mm="ဆိုင်" href="shop.html">Shop</a>
+<a class="text-forest font-semibold border-b border-forest/60 pb-0.5" data-en="Shipping" data-mm="ပို့ဆောင်ရေး" href="shipping-faq.html">Shipping</a>
+<a class="text-forest/70 hover:text-forest" data-en="Benefits" data-mm="အကျိုးကျေးဇူးများ" href="benefits.html">Benefits</a>
+<button class="js-open-cert text-forest/70 hover:text-forest transition-colors" data-en="Certificate" data-mm="လက်မှတ်">
+              Certificate
+            </button>
+<button class="inline-flex items-center gap-1.5 rounded-full border border-forest/20 bg-cream/60 px-3 py-1.5 text-[11px] font-semibold tracking-[0.18em] uppercase text-forest/80 hover:border-gold/50 hover:text-forest transition-colors select-none" id="lang-toggle" onclick="toggleLanguage()" title="Switch Language">
+<span class="text-base leading-none" id="lang-flag">🇲🇲</span>
+<span id="lang-label">မြန်မာ</span>
+</button>
+<a class="ml-4 inline-flex items-center rounded-full border border-gold/40 bg-gold px-4 py-1.5 text-xs font-semibold tracking-[0.28em] text-cream shadow-sm hover:bg-gold/90" data-en="Contact" data-mm="ဆက်သွယ်ရန်" href="contact.html">
+              Contact
+            </a>
+</nav>
+</div>
+<nav class="md:hidden pt-2 pb-4 space-y-2 text-xs tracking-[0.22em] uppercase hidden" id="nav-menu-mobile">
+<a class="block text-forest/80" data-en="Shop" data-mm="ဆိုင်" href="shop.html">Shop</a>
+<a class="block text-forest font-semibold" data-en="Shipping" data-mm="ပို့ဆောင်ရေး" href="shipping-faq.html">Shipping</a>
+<a class="block text-forest/80" data-en="Benefits" data-mm="အကျိုးကျေးဇူးများ" href="benefits.html">Benefits</a>
+<button class="js-open-cert block text-forest/80" data-en="Certificate" data-mm="လက်မှတ်">
+            Certificate
+          </button>
+<button class="inline-flex items-center gap-1.5 rounded-full border border-forest/20 bg-cream/60 px-3 py-1.5 text-[11px] font-semibold tracking-[0.18em] uppercase text-forest/80 hover:border-gold/50 hover:text-forest transition-colors select-none" onclick="toggleLanguage()">
+<span class="text-base leading-none">🇲🇲</span>
+<span>မြန်မာ</span>
+</button>
+<a class="inline-flex items-center rounded-full border border-gold/40 bg-gold px-4 py-1.5 text-[11px] font-semibold tracking-[0.28em] text-cream shadow-sm" data-en="Contact" data-mm="ဆက်သွယ်ရန်" href="contact.html">
+            Contact
+          </a>
+</nav>
+</div>
+</header>
+<!-- Certificate Modal Overlay -->
+<div class="fixed inset-0 z-40 bg-black/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-200" id="certificate-overlay"></div>
+<!-- Certificate Modal -->
+<div aria-labelledby="certificate-title" aria-modal="true" class="fixed inset-0 z-50 flex items-center justify-center opacity-0 pointer-events-none transform scale-95 transition-all duration-200" id="certificate-modal" role="dialog">
+<div class="mx-4 max-w-lg rounded-3xl bg-cream shadow-luxe border border-gold/40">
+<div class="flex items-center justify-between px-6 pt-5 pb-3 border-b border-forest/5">
+<div>
+<h2 class="font-serif text-lg tracking-wide text-forest" data-en="Shipping &amp; Storage Note" data-mm="ပို့ဆောင်ရေး နှင့် သိုလှောင်ရေး မှတ်စု" id="certificate-title">
+              Shipping &amp; Storage Note
+            </h2>
+<p class="text-[11px] uppercase tracking-[0.25em] text-forest/60" data-en="Placeholder Moisture Control" data-mm="နမူနာ စိုထိုင်းဆ ထိန်းချုပ်ရေး">
+              Placeholder Moisture Control
+            </p>
+</div>
+<button aria-label="Close certificate" class="js-close-cert inline-flex h-8 w-8 items-center justify-center rounded-full border border-forest/10 text-forest/60 hover:bg-cream">
+<span class="text-sm">×</span>
+</button>
+</div>
+<div class="px-6 py-5 space-y-4 text-sm text-forest/80">
+<p data-en="Replace this text later with your final storage guidelines, including temperature and humidity ranges." data-mm="နောက်ပိုင်းတွင် အပူချိန်နှင့် စိုထိုင်းဆ ကန့်သတ်ချက်များ အပါအဝင် သိုလှောင်ရေး လမ်းညွှန်ချက်များဖြင့် ဤစာသားကို အစားထိုးပါ။">
+            Replace this text later with your final storage guidelines,
+            including temperature and humidity ranges.
+          </p>
+</div>
+<div class="flex items-center justify-between px-6 py-4 border-t border-forest/5">
+<p class="text-[11px] tracking-[0.24em] uppercase text-forest/50" data-en="Royal Nest" data-mm="Royal Nest">
+            Royal Nest
+          </p>
+<button class="js-close-cert inline-flex items-center rounded-full border border-forest/10 bg-forest text-cream px-4 py-1.5 text-[11px] tracking-[0.24em] uppercase" data-en="Close" data-mm="ပိတ်မည်">
+            Close
+          </button>
+</div>
+</div>
+</div>
+<!-- Main -->
+<main class="pt-24 md:pt-28 pb-14">
+<section class="border-b border-forest/10 bg-gradient-to-r from-cream to-forest/5">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-7 flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+<div>
+<p class="text-[11px] uppercase tracking-[0.3em] text-forest/60 mb-1.5" data-en="Shipping &amp; FAQ" data-mm="ပို့ဆောင်ရေး နှင့် မေးမြန်းချက်">
+              Shipping &amp; FAQ
+            </p>
+<h1 class="font-serif text-2xl md:text-3xl text-forest mb-1.5" data-en="Placeholder notes on packaging, moisture control, and delivery." data-mm="ထုပ်ပိုးမှု၊ စိုထိုင်းဆ ထိန်းချုပ်ရေးနှင့် ပို့ဆောင်ရေး မှတ်စုများ">
+              Placeholder notes on packaging, moisture control, and delivery.
+            </h1>
+<p class="text-sm text-forest/75 max-w-xl" data-en="Update this page when you finalize your courier partners, lead times, and storage policies." data-mm="ကုရိယာမိတ်ဖက်များ၊ ဦးဆောင်ချိန်နှင့် သိုလှောင်ရေး မူဝါဒများ ပြီးဆုံးသောအခါ ဤစာမျက်နှာကို ပြောင်းလဲပါ">
+              Update this page when you finalize your courier partners, lead
+              times, and storage policies.
+            </p>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm text-forest/80">
+<article class="rounded-3xl border border-forest/10 bg-cream/80 p-5">
+<h2 class="font-serif text-lg text-forest mb-2" data-en="Packaging &amp; Moisture Control" data-mm="ထုပ်ပိုးမှု နှင့် စိုထိုင်းဆ ထိန်းချုပ်ရေး">
+              Packaging &amp; Moisture Control
+            </h2>
+<p data-en="Placeholder explanation of your vacuum sealing, desiccant use, and moisture-control practices. Replace with your own specifics." data-mm="ဗလူမ်ဆီလ်ခြင်း၊ ခြောက်ဆေးသုံးစွဲမှုနှင့် စိုထိုင်းဆ ထိန်းချုပ်မှုနည်းလမ်းများကို ဤနေရာတွင် ဖော်ပြပါ">
+              Placeholder explanation of your vacuum sealing, desiccant use, and
+              moisture-control practices. Replace with your own specifics.
+            </p>
+</article>
+<div class="grid gap-5 md:grid-cols-2">
+<article class="rounded-3xl border border-forest/10 bg-cream/80 p-5">
+<h3 class="font-serif text-base text-forest mb-1.5" data-en="Delivery Times" data-mm="ပို့ဆောင်ချိန်">
+                Delivery Times
+              </h3>
+<p data-en="Placeholder text describing typical domestic and international delivery windows and any cut-off times." data-mm="ပုံမှန် ပြည်တွင်းနှင့် နိုင်ငံတကာ ပို့ဆောင်ချိန်ဝင်း နှင့် နောက်ဆုံးထားချိန်များ ဖော်ပြပါ">
+                Placeholder text describing typical domestic and international
+                delivery windows and any cut-off times.
+              </p>
+</article>
+<article class="rounded-3xl border border-forest/10 bg-cream/80 p-5">
+<h3 class="font-serif text-base text-forest mb-1.5" data-en="Customs &amp; Duties" data-mm="အကောက်ခွန် နှင့် ဝင်ငွေ">
+                Customs &amp; Duties
+              </h3>
+<p data-en="Placeholder notes about how you handle customs documentation and who is responsible for import duties." data-mm="အကောက်ခွန် စာရွက်စာတမ်းများ မည်သို့ စီမံသည်နှင့် တင်သွင်းသည့် ဝင်ငွေ တာဝန်ရှိသူ ဖော်ပြပါ">
+                Placeholder notes about how you handle customs documentation and
+                who is responsible for import duties.
+              </p>
+</article>
+</div>
+<div class="grid gap-5 md:grid-cols-2">
+<article class="rounded-3xl border border-forest/10 bg-cream/80 p-5">
+<h3 class="font-serif text-base text-forest mb-1.5" data-en="Storage After Arrival" data-mm="ရောက်ရှိပြီးနောက် သိုလှောင်ရေး">
+                Storage After Arrival
+              </h3>
+<p data-en="Placeholder guidance on how soon to use the nests, where to store them, and how to avoid moisture exposure." data-mm="အ둥်းများ မည်မျှ မြန်မြန် သုံးသင့်သည်၊ မည်ကဲ့သို့ သိမ်းဆည်းသည်နှင့် စိုထိုင်းဆ ထိတ်ကြောက်မှုကို မည်သို့ ရှောင်ကြဉ်ရမည်ကို ညွှန်ကြားပါ">
+                Placeholder guidance on how soon to use the nests, where to
+                store them, and how to avoid moisture exposure.
+              </p>
+</article>
+<article class="rounded-3xl border border-forest/10 bg-cream/80 p-5">
+<h3 class="font-serif text-base text-forest mb-1.5" data-en="Damage or Delay" data-mm="ပျက်စီးမှု သို့မဟုတ် နောက်ကျမှု">
+                Damage or Delay
+              </h3>
+<p data-en="Placeholder instructions for what customers should do if a box arrives damaged or significantly delayed." data-mm="အသေတ္တာ ပျက်စီး၍ ရောက်ရှိပါက သို့မဟုတ် သိသာထင်ရှားစွာ နောက်ကျပါက ဖောက်သည်များ မည်သို့ ဆောင်ရွက်ရမည်ကို ညွှန်ကြားပါ">
+                Placeholder instructions for what customers should do if a box
+                arrives damaged or significantly delayed.
+              </p>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Viber Button -->
+<a class="js-order-viber fixed bottom-5 right-4 md:bottom-8 md:right-8 z-50 inline-flex items-center gap-2 rounded-full bg-forest px-4 py-2 shadow-luxe text-cream text-[11px] uppercase tracking-[0.28em]" data-en="Viber Chat" data-mm="Viber ချတ်" data-source="Floating Viber" href="#">
+<span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-cream/10 border border-cream/40">
+<span class="h-2 w-2 rounded-full bg-green-400"></span>
+</span>
+      Viber Chat
+    </a>
+<!-- Footer -->
+<footer class="border-t border-forest/10 bg-forest text-cream mt-12">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
+<!-- Top section: 3 columns -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 pb-8 border-b border-cream/10">
+<!-- Brand -->
+<div>
+<div class="flex items-center space-x-3 mb-3">
+<div class="h-8 w-8 rounded-full bg-gradient-to-br from-gold via-cream to-forest flex items-center justify-center shadow-md flex-shrink-0">
+<span class="text-[10px] font-semibold tracking-[0.18em] text-cream">RN</span>
+</div>
+<div class="flex flex-col leading-tight">
+<span class="font-serif text-base tracking-wide uppercase text-cream" data-en="Royal Nest" data-mm="Royal Nest">Royal Nest</span>
+<span class="text-[10px] tracking-[0.22em] uppercase text-cream/50" data-en="Edible Bird's Nest" data-mm="ငှက်ပျောဝါး အ둥်း">Edible Bird's Nest</span>
+</div>
+</div>
+<p class="text-xs text-cream/60 leading-relaxed max-w-xs" data-en="Premium edible bird's nest, ethically harvested and certified for purity." data-mm="အရည်အသွေးမြင့် ငှက်အ둥်း၊윤리적으로 ကောက်ခံပြီး သန့်စင်မှုကို အသိအမှတ်ပြုထားသည်။">
+              Premium edible bird's nest, ethically harvested and certified for purity.
+            </p>
+</div>
+<!-- Contact -->
+<div>
+<h4 class="text-[11px] uppercase tracking-[0.28em] text-gold mb-4" data-en="Contact Us" data-mm="ဆက်သွယ်ရန်">Contact Us</h4>
+<ul class="space-y-3 text-xs text-cream/70">
+<li class="flex items-start gap-2">
+<!-- Phone icon -->
+<svg class="w-3.5 h-3.5 mt-0.5 text-gold flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498A1 1 0 0121 15.72V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span>+95 9 XXX XXX XXX</span>
+</li>
+<li class="flex items-start gap-2">
+<!-- Email icon -->
+<svg class="w-3.5 h-3.5 mt-0.5 text-gold flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span>hello@royalnest.com</span>
+</li>
+<li class="flex items-start gap-2">
+<!-- Viber icon -->
+<svg class="w-3.5 h-3.5 mt-0.5 text-gold flex-shrink-0" fill="currentColor" viewbox="0 0 24 24"><path d="M11.4 0C5.5 0 .9 4.4.9 9.8c0 3 1.5 5.7 3.9 7.5v3.6l3.4-1.9c1 .3 2.1.4 3.2.4 5.9 0 10.5-4.4 10.5-9.8C22 4.4 17.3 0 11.4 0zm1 13.2l-2.6-2.8-5 2.8 5.5-5.8 2.6 2.8 5-2.8-5.5 5.8z"></path></svg>
+<span data-en="Viber: +95 9 XXX XXX XXX" data-mm="Viber: +95 9 XXX XXX XXX">Viber: +95 9 XXX XXX XXX</span>
+</li>
+</ul>
+</div>
+<!-- Payment Methods -->
+<div>
+<h4 class="text-[11px] uppercase tracking-[0.28em] text-gold mb-4" data-en="We Accept" data-mm="ငွေပေးချေမှု">We Accept</h4>
+<div class="flex flex-wrap gap-2">
+<!-- Cash on Delivery -->
+<span class="inline-flex items-center gap-1.5 rounded-lg border border-cream/15 bg-cream/5 px-2.5 py-1.5 text-[10px] tracking-[0.16em] uppercase text-cream/70">
+<svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span data-en="Cash on Delivery" data-mm="ငွေသားပေး">Cash on Delivery</span>
+</span>
+<!-- Bank Transfer -->
+<span class="inline-flex items-center gap-1.5 rounded-lg border border-cream/15 bg-cream/5 px-2.5 py-1.5 text-[10px] tracking-[0.16em] uppercase text-cream/70">
+<svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span data-en="Bank Transfer" data-mm="ဘဏ်လွှဲ">Bank Transfer</span>
+</span>
+<!-- KBZPay -->
+<span class="inline-flex items-center gap-1.5 rounded-lg border border-cream/15 bg-cream/5 px-2.5 py-1.5 text-[10px] tracking-[0.16em] uppercase text-cream/70">
+<svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span>KBZPay</span>
+</span>
+<!-- Wave Pay -->
+<span class="inline-flex items-center gap-1.5 rounded-lg border border-cream/15 bg-cream/5 px-2.5 py-1.5 text-[10px] tracking-[0.16em] uppercase text-cream/70">
+<svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span>Wave Pay</span>
+</span>
+<!-- Visa / MC -->
+<span class="inline-flex items-center gap-1.5 rounded-lg border border-cream/15 bg-cream/5 px-2.5 py-1.5 text-[10px] tracking-[0.16em] uppercase text-cream/70">
+<svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+<span>Visa / Mastercard</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Bottom strip -->
+<div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+<p class="text-[10px] tracking-[0.24em] uppercase text-cream/40" data-en="© 2026 Royal Nest. All Rights Reserved." data-mm="© ၂၀၂၆ Royal Nest. မူပိုင်ခွင့် ကြောင်းပြချက်">
+            © 2026 Royal Nest. All Rights Reserved.
+          </p>
+<div class="flex items-center gap-4 text-[10px] text-cream/40 tracking-[0.18em] uppercase">
+<a class="hover:text-cream/70 transition-colors" data-en="Shipping &amp; FAQ" data-mm="ပို့ဆောင်ခ &amp; မေးမြန်းချက်" href="shipping-faq.html">Shipping &amp; FAQ</a>
+<a class="hover:text-cream/70 transition-colors" data-en="How to Cook" data-mm="ချက်ပြုတ်နည်း" href="how-to-cook.html">How to Cook</a>
+<a class="hover:text-cream/70 transition-colors" data-en="Testimonials" data-mm="သုံးသပ်ချက်များ" href="testimonials.html">Testimonials</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
